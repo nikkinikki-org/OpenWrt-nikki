@@ -3,7 +3,7 @@
 'use strict';
 
 import { access, popen, writefile } from 'fs';
-import { get_users, get_groups, get_cgroups, load_profile } from '/etc/nikki/ucode/include.uc';
+import { get_users, get_groups, get_cgroups, load_profile, shellquote } from '/etc/nikki/ucode/include.uc';
 
 const methods = {
 	version: {
@@ -84,7 +84,7 @@ const methods = {
 
 			const url = (api_tls_listen ?? api_listen) + path;
 
-			const process = popen(`curl --proto-default '${protocol}' --insecure --request '${method}' --oauth2-bearer '${api_secret}' --url-query '${query}' --data '${body}' '${url}'`);
+			const process = popen(`curl --proto-default ${shellquote(protocol)} --insecure --request ${shellquote(method)} --oauth2-bearer ${shellquote(api_secret)} --url-query ${shellquote(query)} --data ${shellquote(body)} ${shellquote(url)}`);
 			if (process) {
 				result = json(process);
 				process.close();

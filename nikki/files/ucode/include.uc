@@ -1,5 +1,9 @@
 import { readfile, popen } from 'fs';
 
+export function shellquote(s) {
+	return `'${replace(s, "'", "'\\''")}'`;
+};
+
 export function uci_bool(obj) {
 	return obj == null ? null : obj == '1';
 };
