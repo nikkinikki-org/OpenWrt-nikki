@@ -34,7 +34,7 @@ return view.extend({
         };
 
         for (const subscription of subscriptions) {
-            o.value(nikki.subscriptionsDir + '/' + subscription['.name'] + '.yaml', _('Subscription:') + subscription.name);
+            o.value(nikki.subscriptionsDir + '/' + subscription['.name'] + '.yaml', _('Subscription:') + subscription['.name']);
         };
 
         for (const ruleProvider of ruleProviders) {

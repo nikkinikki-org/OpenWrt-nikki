@@ -27,12 +27,9 @@ return view.extend({
 
         s = m.section(form.GridSection, 'subscription', _('Subscription'));
         s.addremove = true;
-        s.anonymous = true;
+        s.anonymous = false;
         s.sortable = true;
         s.modaltitle = _('Edit Subscription');
-
-        o = s.option(form.Value, 'name', _('Subscription Name'));
-        o.rmempty = false;
 
         o = s.option(form.Value, 'used', _('Used'));
         o.modalonly = false;

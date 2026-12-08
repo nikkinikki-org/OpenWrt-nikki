@@ -104,7 +104,7 @@ return view.extend({
         };
 
         for (const subscription of subscriptions) {
-            o.value('subscription:' + subscription['.name'], _('Subscription:') + subscription.name);
+            o.value('subscription:' + subscription['.name'], _('Subscription:') + subscription['.name']);
         };
 
         o = s.option(form.Value, 'start_delay', _('Start Delay'));
