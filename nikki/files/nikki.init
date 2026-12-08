@@ -546,45 +546,67 @@ clear_logs() {
 }
 
 update_subscription() {
-	local subscription_section; subscription_section="$1"
-	if [ -z "$subscription_section" ]; then
+	local section; section="$1"
+	if [ -z "$section" ]; then
 		return
 	fi
 	# check if subscription section exists
-	if [ "$(uci_get "nikki" "$subscription_section")" != "subscription" ]; then
-		log "Profile" "Subscription section '$subscription_section' does not exist."
+	if [ "$(uci_get "nikki" "$section")" != "subscription" ]; then
+		log "Profile" "Subscription section '$section' does not exist."
 		return
 	fi
 	# get subscription config
-	local subscription_info_url subscription_url subscription_user_agent
-	subscription_info_url=$(uci_get "nikki" "$subscription_section" "info_url")
-	subscription_url=$(uci_get "nikki" "$subscription_section" "url")
-	subscription_user_agent=$(uci_get "nikki" "$subscription_section" "user_agent")
+	local info_url url user_agent
+	info_url=$(uci_get "nikki" "$section" "info_url")
+	url=$(uci_get "nikki" "$section" "url")
+	user_agent=$(uci_get "nikki" "$section" "user_agent")
+	# prepare request headers
+	local info_request_header_tmpfile; info_request_header_tmpfile="$TEMP_DIR/$section.info.request.headers"
+	local request_header_tmpfile; request_header_tmpfile="$TEMP_DIR/$section.request.headers"
+	rm -f "$info_request_header_tmpfile" "$request_header_tmpfile"
+	touch "$info_request_header_tmpfile" "$request_header_tmpfile"
+	chmod 600 "$info_request_header_tmpfile" "$request_header_tmpfile"
+	local header_section header_subscription header_name header_value header_for_info header_for_content
+	uci show "nikki" | grep -o -E 'nikki\.@subscription_header\[[[:digit:]]+\]=subscription_header' | cut -d '=' -f 1 | cut -d '.' -f 2 | while read -r header_section; do
+		header_subscription=$(uci_get "nikki" "$header_section" "subscription")
+		if [ "$header_subscription" = "$section" ]; then
+			header_name=$(uci_get "nikki" "$header_section" "name")
+			header_value=$(uci_get "nikki" "$header_section" "value")
+			header_for_info=$(uci_get "nikki" "$header_section" "for_info" 1)
+			header_for_content=$(uci_get "nikki" "$header_section" "for_content" 1)
+			if [ "$header_for_info" = 1 ]; then
+				printf '%s: %s\n' "$header_name" "$header_value" >> "$info_request_header_tmpfile"
+			fi
+			if [ "$header_for_content" = 1 ]; then
+				printf '%s: %s\n' "$header_name" "$header_value" >> "$request_header_tmpfile"
+			fi
+		fi
+	done
 	# update subscription
-	log "Profile" "Update subscription: $subscription_section."
+	log "Profile" "Update subscription: $section."
 	local success
-	local subscription_info_header_tmpfile; subscription_info_header_tmpfile="$TEMP_DIR/$subscription_section.info.header"
-	local subscription_header_tmpfile; subscription_header_tmpfile="$TEMP_DIR/$subscription_section.header"
-	local subscription_tmpfile; subscription_tmpfile="$TEMP_DIR/$subscription_section.yaml"
-	local subscription_info_file
-	local subscription_file; subscription_file="$SUBSCRIPTIONS_DIR/$subscription_section.yaml"
+	local info_header_tmpfile; info_header_tmpfile="$TEMP_DIR/$section.info.header"
+	local header_tmpfile; header_tmpfile="$TEMP_DIR/$section.header"
+	local tmpfile; tmpfile="$TEMP_DIR/$section.yaml"
+	local info_file
+	local file; file="$SUBSCRIPTIONS_DIR/$section.yaml"
 	# fetch subscription info
-	if [ -n "$subscription_info_url" ]; then
+	if [ -n "$info_url" ]; then
 		log "Profile" "Fetch subscription info."
-		if curl -s -f -m 120 --connect-timeout 15 --retry 3 -L -X GET -A "$subscription_user_agent" -D "$subscription_info_header_tmpfile" "$subscription_info_url" > /dev/null 2>&1; then
-			if [ ! -f "$subscription_info_file" ] && grep -q -i "subscription-userinfo:" "$subscription_info_header_tmpfile"; then
-				subscription_info_file="$subscription_info_header_tmpfile"
+		if curl -s -f -m 120 --connect-timeout 15 --retry 3 -L -X GET -A "$user_agent" -H "@$info_request_header_tmpfile" -D "$info_header_tmpfile" "$info_url" > /dev/null 2>&1; then
+			if [ ! -f "$info_file" ] && grep -q -i "subscription-userinfo:" "$info_header_tmpfile"; then
+				info_file="$info_header_tmpfile"
 			fi
 		fi
 	fi
 	# download subscription
 	log "Profile" "Download subscription."
-	if curl -s -f -m 120 --connect-timeout 15 --retry 3 -L -X GET -A "$subscription_user_agent" -D "$subscription_header_tmpfile" -o "$subscription_tmpfile" "$subscription_url" > /dev/null 2>&1; then
+	if curl -s -f -m 120 --connect-timeout 15 --retry 3 -L -X GET -A "$user_agent" -H "@$request_header_tmpfile" -D "$header_tmpfile" -o "$tmpfile" "$url" > /dev/null 2>&1; then
 		log "Profile" "Subscription download successful."
-		if [ ! -f "$subscription_info_file" ] && grep -q -i "subscription-userinfo:" "$subscription_header_tmpfile"; then
-			subscription_info_file="$subscription_header_tmpfile"
+		if [ ! -f "$info_file" ] && grep -q -i "subscription-userinfo:" "$header_tmpfile"; then
+			info_file="$header_tmpfile"
 		fi
-		if yq -M -p yaml -o yaml -e 'has("proxies") or has("proxy-providers")' "$subscription_tmpfile" > /dev/null 2>&1; then
+		if yq -M -p yaml -o yaml -e 'has("proxies") or has("proxy-providers")' "$tmpfile" > /dev/null 2>&1; then
 			log "Profile" "Subscription is valid."
 			success=1
 		else
@@ -598,62 +620,59 @@ update_subscription() {
 	# check if success
 	if [ "$success" = 1 ]; then
 		log "Profile" "Subscription update successful."
-		if [ -f "$subscription_info_file" ]; then
+		if [ -f "$info_file" ]; then
 			# reset subscription info
-			uci_remove "nikki" "$subscription_section" "expire" > /dev/null 2>&1
-			uci_remove "nikki" "$subscription_section" "upload" > /dev/null 2>&1
-			uci_remove "nikki" "$subscription_section" "download" > /dev/null 2>&1
-			uci_remove "nikki" "$subscription_section" "total" > /dev/null 2>&1
-			uci_remove "nikki" "$subscription_section" "used" > /dev/null 2>&1
-			uci_remove "nikki" "$subscription_section" "avaliable" > /dev/null 2>&1
-			uci_remove "nikki" "$subscription_section" "update" > /dev/null 2>&1
-			uci_remove "nikki" "$subscription_section" "success" > /dev/null 2>&1
+			uci_remove "nikki" "$section" "expire" > /dev/null 2>&1
+			uci_remove "nikki" "$section" "upload" > /dev/null 2>&1
+			uci_remove "nikki" "$section" "download" > /dev/null 2>&1
+			uci_remove "nikki" "$section" "total" > /dev/null 2>&1
+			uci_remove "nikki" "$section" "used" > /dev/null 2>&1
+			uci_remove "nikki" "$section" "avaliable" > /dev/null 2>&1
+			uci_remove "nikki" "$section" "update" > /dev/null 2>&1
+			uci_remove "nikki" "$section" "success" > /dev/null 2>&1
 			# set subscription info variables
-			local subscription_expire subscription_upload subscription_download subscription_total subscription_used subscription_avaliable
-			subscription_expire=$(grep -i "subscription-userinfo: " "$subscription_info_file" | grep -i -o -E "expire=[[:digit:]]+" | cut -d '=' -f 2)
-			subscription_upload=$(grep -i "subscription-userinfo: " "$subscription_info_file" | grep -i -o -E "upload=[[:digit:]]+" | cut -d '=' -f 2)
-			subscription_download=$(grep -i "subscription-userinfo: " "$subscription_info_file" | grep -i -o -E "download=[[:digit:]]+" | cut -d '=' -f 2)
-			subscription_total=$(grep -i "subscription-userinfo: " "$subscription_info_file" | grep -i -o -E "total=[[:digit:]]+" | cut -d '=' -f 2)
-			if [ -n "$subscription_upload" ] && [ -n "$subscription_download" ]; then
-				subscription_used=$((subscription_upload + subscription_download))
-				if [ -n "$subscription_total" ]; then
-					subscription_avaliable=$((subscription_total - subscription_used))
+			local expire upload download total used avaliable
+			expire=$(grep -i "subscription-userinfo: " "$info_file" | grep -i -o -E "expire=[[:digit:]]+" | cut -d '=' -f 2)
+			upload=$(grep -i "subscription-userinfo: " "$info_file" | grep -i -o -E "upload=[[:digit:]]+" | cut -d '=' -f 2)
+			download=$(grep -i "subscription-userinfo: " "$info_file" | grep -i -o -E "download=[[:digit:]]+" | cut -d '=' -f 2)
+			total=$(grep -i "subscription-userinfo: " "$info_file" | grep -i -o -E "total=[[:digit:]]+" | cut -d '=' -f 2)
+			if [ -n "$upload" ] && [ -n "$download" ]; then
+				used=$((upload + download))
+				if [ -n "$total" ]; then
+					avaliable=$((total - used))
 				fi
 			fi
 			# update subscription info
-			if [ -n "$subscription_expire" ]; then
-				uci_set "nikki" "$subscription_section" "expire" "$(date "+%Y-%m-%d %H:%M:%S" -d "@$subscription_expire")"
+			if [ -n "$expire" ]; then
+				uci_set "nikki" "$section" "expire" "$(date "+%Y-%m-%d %H:%M:%S" -d "@$expire")"
 			fi
-			if [ -n "$subscription_upload" ]; then
-				uci_set "nikki" "$subscription_section" "upload" "$(format_filesize "$subscription_upload")"
+			if [ -n "$upload" ]; then
+				uci_set "nikki" "$section" "upload" "$(format_filesize "$upload")"
 			fi
-			if [ -n "$subscription_download" ]; then
-				uci_set "nikki" "$subscription_section" "download" "$(format_filesize "$subscription_download")"
+			if [ -n "$download" ]; then
+				uci_set "nikki" "$section" "download" "$(format_filesize "$download")"
 			fi
-			if [ -n "$subscription_total" ]; then
-				uci_set "nikki" "$subscription_section" "total" "$(format_filesize "$subscription_total")"
+			if [ -n "$total" ]; then
+				uci_set "nikki" "$section" "total" "$(format_filesize "$total")"
 			fi
-			if [ -n "$subscription_used" ]; then
-				uci_set "nikki" "$subscription_section" "used" "$(format_filesize "$subscription_used")"
+			if [ -n "$used" ]; then
+				uci_set "nikki" "$section" "used" "$(format_filesize "$used")"
 			fi
-			if [ -n "$subscription_avaliable" ]; then
-				uci_set "nikki" "$subscription_section" "avaliable" "$(format_filesize "$subscription_avaliable")"
+			if [ -n "$avaliable" ]; then
+				uci_set "nikki" "$section" "avaliable" "$(format_filesize "$avaliable")"
 			fi
 		fi
-		uci_set "nikki" "$subscription_section" "update" "$(date "+%Y-%m-%d %H:%M:%S")"
-		uci_set "nikki" "$subscription_section" "success" "1"
+		uci_set "nikki" "$section" "update" "$(date "+%Y-%m-%d %H:%M:%S")"
+		uci_set "nikki" "$section" "success" "1"
 		# update subscription file
-		rm -f "$subscription_info_header_tmpfile"
-		rm -f "$subscription_header_tmpfile"
-		mv -f "$subscription_tmpfile" "$subscription_file"
+		rm -f "$info_request_header_tmpfile" "$request_header_tmpfile" "$info_header_tmpfile" "$header_tmpfile"
+		mv -f "$tmpfile" "$file"
 	elif [ "$success" = 0 ]; then
 		log "Profile" "Subscription update failed."
 		# update subscription info
-		uci_set "nikki" "$subscription_section" "success" "0"
+		uci_set "nikki" "$section" "success" "0"
 		# remove tmpfile
-		rm -f "$subscription_info_header_tmpfile"
-		rm -f "$subscription_header_tmpfile"
-		rm -f "$subscription_tmpfile"
+		rm -f "$info_request_header_tmpfile" "$request_header_tmpfile" "$info_header_tmpfile" "$header_tmpfile" "$tmpfile"
 	fi
 	uci_commit "nikki"
 }

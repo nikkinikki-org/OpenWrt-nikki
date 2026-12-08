@@ -30,6 +30,14 @@ return view.extend({
         s.anonymous = false;
         s.sortable = true;
         s.modaltitle = _('Edit Subscription');
+        s.handleRemove = function (section_id, ev) {
+            for (const header of uci.sections('nikki', 'subscription_header')) {
+                if (header.subscription === section_id) {
+                    uci.remove('nikki', header['.name']);
+                }
+            }
+            return this.super('handleRemove', [section_id, ev]);
+        };
 
         o = s.option(form.Value, 'used', _('Used'));
         o.modalonly = false;
@@ -81,6 +89,36 @@ return view.extend({
         o.rmempty = false;
         o.value('remote', _('Remote'));
         o.value('local', _('Local'));
+
+        o = s.option(form.SectionValue, '_headers', form.TableSection, 'subscription_header', _('Headers'));
+        o.modalonly = true;
+        o.subsection.addremove = true;
+        o.subsection.anonymous = true;
+        o.subsection.sortable = true;
+        o.subsection.filter = function (section_id) {
+            const subscription = uci.get('nikki', section_id, 'subscription');
+            return !subscription || subscription === this.parentoption.section.section;
+        };
+        o.parse = function (section_id) {
+            for (const header_section of this.subsection.cfgsections()) {
+                uci.set('nikki', header_section, 'subscription', section_id);
+            }
+            return this.subsection.parse(section_id);
+        };
+
+        so = o.subsection.option(form.Value, 'name', _('Header Name'));
+        so.rmempty = false;
+
+        so = o.subsection.option(form.Value, 'value', _('Header Value'));
+        so.rmempty = false;
+
+        so = o.subsection.option(form.Flag, 'for_info', _('Use for Subscription Info'));
+        so.default = '1';
+        so.rmempty = false;
+
+        so = o.subsection.option(form.Flag, 'for_content', _('Use for Subscription Content'));
+        so.default = '1';
+        so.rmempty = false;
 
         return m.render();
     }
