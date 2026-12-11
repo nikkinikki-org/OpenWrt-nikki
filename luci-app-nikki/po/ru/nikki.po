@@ -8,27 +8,27 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:111
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:110
 msgid "API Listen"
 msgstr "Прослушивание API"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:128
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:127
 msgid "API Secret"
 msgstr "Секрет API"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:119
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:118
 msgid "API TLS Cert"
 msgstr "Сертификат TLS API"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:125
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:124
 msgid "API TLS ECH Key"
 msgstr "Ключ ECH TLS API"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:122
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:121
 msgid "API TLS Key"
 msgstr "Ключ TLS API"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:115
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:114
 msgid "API TLS Listen"
 msgstr "Прослушивание TLS API"
 
@@ -54,7 +54,7 @@ msgstr "Мягкий лимит адресного пространства"
 msgid "All Port"
 msgstr "Все порты"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:140
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:139
 msgid "Allow Lan"
 msgstr "Разрешить LAN"
 
@@ -69,7 +69,7 @@ msgstr "Настройки приложения"
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/log.js:54
 msgid "App Log"
-msgstr "Лог приложения"
+msgstr "Журнал приложения"
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/app.js:43
 msgid "App Version"
@@ -125,12 +125,12 @@ msgstr "Выбрать профиль"
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/log.js:29
 msgid "Clear At Stop"
-msgstr ""
+msgstr "Очищать при остановке"
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/log.js:58
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/log.js:91
 msgid "Clear Log"
-msgstr "Очистить лог"
+msgstr "Очистить журнал"
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/proxy.js:182
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/proxy.js:187
@@ -139,7 +139,7 @@ msgstr "Часто используемые порты"
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/log.js:87
 msgid "Core Log"
-msgstr "Лог ядра"
+msgstr "Журнал ядра"
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/app.js:125
 msgid "Core Only"
@@ -176,7 +176,7 @@ msgstr "Режим DNS"
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/log.js:120
 msgid "Debug Log"
-msgstr "Отладочный лог"
+msgstr "Отладочный журнал"
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:553
 msgid "Destination IP"
@@ -198,7 +198,7 @@ msgstr "TCP-порт назначения для прокси"
 msgid "Destination UDP Port to Proxy"
 msgstr "UDP-порт назначения для прокси"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:195
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:194
 msgid "Device Name"
 msgstr "Имя устройства"
 
@@ -214,9 +214,9 @@ msgstr "Политика прямого DNS-сервера"
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:72
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:78
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:84
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:135
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:143
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:192
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:134
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:142
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:191
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:212
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:233
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:249
@@ -280,13 +280,13 @@ msgstr "Суффикс домена"
 msgid "Domain Name Wildcard"
 msgstr "Шаблон домена"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:169
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:168
 msgid "Edit Authentications"
 msgstr "Редактировать учётные данные"
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:222
 msgid "Edit DNS Hijacks"
-msgstr "Редактировать подмену DNS"
+msgstr "Редактировать перехват DNS"
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:273
 msgid "Edit Fake-IP Filters"
@@ -330,11 +330,11 @@ msgstr "Редактор"
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:73
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:79
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:85
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:136
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:144
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:177
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:189
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:193
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:135
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:143
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:176
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:188
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:192
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:213
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:230
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:234
@@ -370,7 +370,7 @@ msgstr "Включить"
 msgid "Environment Variable Config"
 msgstr "Переменные окружения"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:47
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:52
 msgid "Expire At"
 msgstr "Истекает"
 
@@ -496,9 +496,21 @@ msgstr "Предоставить доступ к процедурам nikki"
 msgid "Group"
 msgstr "Группа"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:146
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:145
 msgid "HTTP Port"
 msgstr "Порт HTTP"
+
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:109
+msgid "Header Name"
+msgstr "Имя заголовка"
+
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:112
+msgid "Header Value"
+msgstr "Значение заголовка"
+
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:93
+msgid "Headers"
+msgstr "Заголовки"
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/app.js:155
 msgid "Heap Size Hard Limit"
@@ -532,7 +544,7 @@ msgstr "Прокси IPv6"
 msgid "Ignore Sniff Domain Name"
 msgstr "Игнорировать определение доменов"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:138
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:137
 msgid "Inbound Config"
 msgstr "Настройки входящих"
 
@@ -548,7 +560,7 @@ msgstr "LAN-прокси"
 msgid "Least Recently Used (LRU)"
 msgstr "Наименее недавно использованный (LRU)"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:85
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:91
 msgid "Local"
 msgstr "Локально"
 
@@ -563,7 +575,7 @@ msgstr "Настройки журнала"
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:29
 msgid "Log Level"
-msgstr "Уровень логирования"
+msgstr "Уровень журнала"
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:205
 msgid "MTU"
@@ -587,7 +599,7 @@ msgstr "Загрузчик с экономией памяти"
 msgid "Misc"
 msgstr "Прочее"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:154
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:153
 msgid "Mixed Port"
 msgstr "Смешанный порт"
 
@@ -645,11 +657,11 @@ msgstr "Мягкий лимит открытых файлов"
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/app.js:140
 msgid "Number of Processes Hard Limit"
-msgstr ""
+msgstr "Жесткий лимит количества процессов"
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/app.js:137
 msgid "Number of Processes Soft Limit"
-msgstr ""
+msgstr "Мягкий лимит количества процессов"
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/app.js:89
 msgid "Open Dashboard"
@@ -659,9 +671,9 @@ msgstr "Открыть панель"
 msgid "Outbound Interface"
 msgstr "Исходящий интерфейс"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:166
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:165
 msgid "Overwrite Authentication"
-msgstr "Заменить учётные данные"
+msgstr "Переопределить учётные данные"
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:219
 msgid "Overwrite DNS Hijack"
@@ -697,13 +709,13 @@ msgstr "Переопределить политику DNS-серверов"
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:356
 msgid "Overwrite Proxy Server Nameserver Policy"
-msgstr "Перезаписать политику DNS-сервера прокси"
+msgstr "Переопределить политику DNS-сервера прокси"
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:434
 msgid "Overwrite Sniff By Protocol"
 msgstr "Переопределить определение по протоколу"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:183
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:182
 msgid "Password"
 msgstr "Пароль"
 
@@ -715,7 +727,7 @@ msgstr "Перейдите на вкладку редактора, чтобы и
 msgid "Port"
 msgstr "Порт"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:81
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:86
 msgid "Prefer"
 msgstr "Предпочтение"
 
@@ -759,7 +771,7 @@ msgstr "Настройки RLIMIT"
 msgid "Redirect Mode"
 msgstr "Режим перенаправления"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:158
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:157
 msgid "Redirect Port"
 msgstr "Порт перенаправления"
 
@@ -767,7 +779,7 @@ msgstr "Порт перенаправления"
 msgid "Reload Service"
 msgstr "Перезагрузить сервис"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:84
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:90
 msgid "Remote"
 msgstr "Удалённо"
 
@@ -812,15 +824,15 @@ msgstr "Набор правил"
 msgid "Running"
 msgstr "Запущен"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:150
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:149
 msgid "SOCKS Port"
 msgstr "Порт SOCKS"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/app.js:175
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/app.js:183
 msgid "Safe Paths"
 msgstr "Разрешённые пути"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:132
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:131
 msgid "Save Proxy Selection"
 msgstr "Сохранять выбор прокси"
 
@@ -873,7 +885,7 @@ msgstr "Определять Redir-Host"
 msgid "Sniffer Config"
 msgstr "Настройки сниффера"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:198
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:197
 msgid "Stack"
 msgstr "Стек"
 
@@ -905,15 +917,11 @@ msgstr "Статус"
 msgid "Subscription"
 msgstr "Подписка"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:66
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:71
 msgid "Subscription Info Url"
 msgstr "URL сведений о подписке"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:34
-msgid "Subscription Name"
-msgstr "Имя подписки"
-
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:69
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:74
 msgid "Subscription Url"
 msgstr "URL подписки"
 
@@ -943,11 +951,11 @@ msgstr "Режим TCP"
 msgid "TPROXY Mode"
 msgstr "Режим TPROXY"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:162
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:161
 msgid "TPROXY Port"
 msgstr "Порт TPROXY"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:187
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:186
 msgid "TUN Config"
 msgstr "Настройки TUN"
 
@@ -968,7 +976,7 @@ msgstr "Тайм-аут TUN"
 msgid "Test Profile"
 msgstr "Проверить профиль"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:42
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:47
 msgid "Total"
 msgstr "Всего"
 
@@ -1008,8 +1016,8 @@ msgstr "Унифицированная задержка"
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/app.js:157
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/app.js:161
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/app.js:165
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/app.js:185
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/app.js:189
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/app.js:177
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/app.js:181
 msgid "Unlimited"
 msgstr "Без ограничений"
 
@@ -1026,22 +1034,22 @@ msgstr "Без ограничений"
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:98
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:101
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:104
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:113
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:117
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:120
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:123
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:126
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:130
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:134
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:142
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:148
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:152
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:156
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:160
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:164
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:191
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:196
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:200
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:112
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:116
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:119
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:122
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:125
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:129
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:133
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:141
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:147
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:151
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:155
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:159
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:163
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:190
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:195
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:199
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:207
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:211
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:217
@@ -1074,11 +1082,11 @@ msgstr "Без ограничений"
 msgid "Unmodified"
 msgstr "Без изменений"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:60
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:65
 msgid "Update"
 msgstr "Обновить"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:52
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:57
 msgid "Update At"
 msgstr "Обновлено"
 
@@ -1106,7 +1114,15 @@ msgstr "Использовать hosts"
 msgid "Use System Hosts"
 msgstr "Использовать системный hosts"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:37
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:119
+msgid "Use for Subscription Content"
+msgstr "Использовать для содержимого подписки"
+
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:115
+msgid "Use for Subscription Info"
+msgstr "Использовать для информации о подписке"
+
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:42
 msgid "Used"
 msgstr "Использовано"
 
@@ -1114,11 +1130,11 @@ msgstr "Использовано"
 msgid "User"
 msgstr "Пользователь"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:73
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:78
 msgid "User Agent"
 msgstr "User-Agent"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:180
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:179
 msgid "Username"
 msgstr "Имя пользователя"
 

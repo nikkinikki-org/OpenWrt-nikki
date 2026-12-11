@@ -8,27 +8,27 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:111
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:110
 msgid "API Listen"
 msgstr "API 監聽"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:128
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:127
 msgid "API Secret"
 msgstr "API 密碼"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:119
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:118
 msgid "API TLS Cert"
 msgstr "API TLS 憑證"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:125
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:124
 msgid "API TLS ECH Key"
 msgstr "API TLS ECH 金鑰"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:122
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:121
 msgid "API TLS Key"
 msgstr "API TLS 金鑰"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:115
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:114
 msgid "API TLS Listen"
 msgstr "API TLS 監聽"
 
@@ -54,7 +54,7 @@ msgstr "位址空間大小軟限制"
 msgid "All Port"
 msgstr "所有埠"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:140
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:139
 msgid "Allow Lan"
 msgstr "允許區域網路存取"
 
@@ -125,7 +125,7 @@ msgstr "選擇設定檔"
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/log.js:29
 msgid "Clear At Stop"
-msgstr ""
+msgstr "停止時清空"
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/log.js:58
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/log.js:91
@@ -198,7 +198,7 @@ msgstr "要代理的 TCP 目標埠"
 msgid "Destination UDP Port to Proxy"
 msgstr "要代理的 UDP 目標埠"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:195
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:194
 msgid "Device Name"
 msgstr "裝置名稱"
 
@@ -214,9 +214,9 @@ msgstr "Direct Nameserver 跟隨查詢策略"
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:72
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:78
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:84
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:135
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:143
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:192
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:134
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:142
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:191
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:212
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:233
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:249
@@ -280,7 +280,7 @@ msgstr "網域名稱（後綴）"
 msgid "Domain Name Wildcard"
 msgstr "網域名稱（通配符）"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:169
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:168
 msgid "Edit Authentications"
 msgstr "編輯身分驗證"
 
@@ -330,11 +330,11 @@ msgstr "編輯器"
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:73
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:79
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:85
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:136
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:144
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:177
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:189
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:193
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:135
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:143
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:176
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:188
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:192
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:213
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:230
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:234
@@ -370,7 +370,7 @@ msgstr "啟用"
 msgid "Environment Variable Config"
 msgstr "環境變數設定"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:47
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:52
 msgid "Expire At"
 msgstr "到期時間"
 
@@ -425,7 +425,7 @@ msgstr "用於混入的檔案"
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/app.js:103
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/editor.js:33
 msgid "File:"
-msgstr "檔案:"
+msgstr "檔案："
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:423
 msgid "Force Sniff Domain Name"
@@ -496,9 +496,21 @@ msgstr "授予存取 nikki 程序的權限"
 msgid "Group"
 msgstr "使用者群組"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:146
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:145
 msgid "HTTP Port"
 msgstr "HTTP 埠"
+
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:109
+msgid "Header Name"
+msgstr "標頭名稱"
+
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:112
+msgid "Header Value"
+msgstr "標頭值"
+
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:93
+msgid "Headers"
+msgstr "標頭"
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/app.js:155
 msgid "Heap Size Hard Limit"
@@ -532,7 +544,7 @@ msgstr "IPv6 代理"
 msgid "Ignore Sniff Domain Name"
 msgstr "忽略嗅探的網域名稱"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:138
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:137
 msgid "Inbound Config"
 msgstr "入站設定"
 
@@ -548,7 +560,7 @@ msgstr "區域網路代理"
 msgid "Least Recently Used (LRU)"
 msgstr "最近最少使用（LRU）"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:85
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:91
 msgid "Local"
 msgstr "本地"
 
@@ -587,7 +599,7 @@ msgstr "為記憶體受限裝置最佳化的載入器"
 msgid "Misc"
 msgstr "雜項"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:154
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:153
 msgid "Mixed Port"
 msgstr "混合埠"
 
@@ -645,21 +657,21 @@ msgstr "可開啟檔案數量軟限制"
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/app.js:140
 msgid "Number of Processes Hard Limit"
-msgstr ""
+msgstr "進程數硬限制"
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/app.js:137
 msgid "Number of Processes Soft Limit"
-msgstr ""
+msgstr "進程數軟限制"
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/app.js:89
 msgid "Open Dashboard"
-msgstr "開啟儀表板"
+msgstr "開啟面板"
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:52
 msgid "Outbound Interface"
 msgstr "出站介面"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:166
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:165
 msgid "Overwrite Authentication"
 msgstr "覆寫身分驗證"
 
@@ -703,7 +715,7 @@ msgstr "覆蓋 DNS 伺服器查詢策略（節點用）"
 msgid "Overwrite Sniff By Protocol"
 msgstr "覆寫按協定嗅探"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:183
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:182
 msgid "Password"
 msgstr "密碼"
 
@@ -715,7 +727,7 @@ msgstr "請前往編輯器標籤編輯用於混入的檔案"
 msgid "Port"
 msgstr "埠"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:81
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:86
 msgid "Prefer"
 msgstr "優先"
 
@@ -749,7 +761,7 @@ msgstr "代理設定"
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/editor.js:45
 msgid "Proxy Provider:"
-msgstr "代理提供者:"
+msgstr "代理提供者："
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/app.js:135
 msgid "RLIMIT Config"
@@ -759,7 +771,7 @@ msgstr "RLIMIT 設定"
 msgid "Redirect Mode"
 msgstr "Redirect 模式"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:158
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:157
 msgid "Redirect Port"
 msgstr "Redirect 埠"
 
@@ -767,7 +779,7 @@ msgstr "Redirect 埠"
 msgid "Reload Service"
 msgstr "重新載入服務"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:84
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:90
 msgid "Remote"
 msgstr "遠端"
 
@@ -802,7 +814,7 @@ msgstr "規則模式"
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/editor.js:41
 msgid "Rule Provider:"
-msgstr "規則提供者:"
+msgstr "規則提供者："
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:547
 msgid "Rule Set"
@@ -812,15 +824,15 @@ msgstr "規則集"
 msgid "Running"
 msgstr "執行中"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:150
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:149
 msgid "SOCKS Port"
 msgstr "SOCKS 埠"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/app.js:175
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/app.js:183
 msgid "Safe Paths"
 msgstr "安全路徑"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:132
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:131
 msgid "Save Proxy Selection"
 msgstr "儲存節點/策略群組選擇"
 
@@ -873,7 +885,7 @@ msgstr "嗅探 Redir-Host 流量"
 msgid "Sniffer Config"
 msgstr "嗅探器設定"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:198
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:197
 msgid "Stack"
 msgstr "堆疊"
 
@@ -905,22 +917,18 @@ msgstr "狀態"
 msgid "Subscription"
 msgstr "訂閱"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:66
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:71
 msgid "Subscription Info Url"
-msgstr "訂閱信息連結"
+msgstr "訂閱資訊連結"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:34
-msgid "Subscription Name"
-msgstr "訂閱名稱"
-
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:69
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:74
 msgid "Subscription Url"
 msgstr "訂閱連結"
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/app.js:107
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/editor.js:37
 msgid "Subscription:"
-msgstr "訂閱:"
+msgstr "訂閱："
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:75
 msgid "TCP Concurrent"
@@ -943,11 +951,11 @@ msgstr "TCP 模式"
 msgid "TPROXY Mode"
 msgstr "TPROXY 模式"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:162
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:161
 msgid "TPROXY Port"
 msgstr "TPROXY 埠"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:187
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:186
 msgid "TUN Config"
 msgstr "TUN 設定"
 
@@ -968,13 +976,13 @@ msgstr "TUN 等待超時"
 msgid "Test Profile"
 msgstr "檢查設定檔"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:42
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:47
 msgid "Total"
 msgstr "總計"
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/app.js:38
 msgid "Transparent Proxy with Mihomo on OpenWrt."
-msgstr "在 OpenWrt 上使用 Mihomo 進行透明代理."
+msgstr "在 OpenWrt 上使用 Mihomo 進行透明代理。"
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:347
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:481
@@ -1008,8 +1016,8 @@ msgstr "統一延遲"
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/app.js:157
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/app.js:161
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/app.js:165
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/app.js:185
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/app.js:189
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/app.js:177
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/app.js:181
 msgid "Unlimited"
 msgstr "無限制"
 
@@ -1026,22 +1034,22 @@ msgstr "無限制"
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:98
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:101
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:104
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:113
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:117
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:120
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:123
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:126
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:130
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:134
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:142
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:148
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:152
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:156
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:160
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:164
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:191
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:196
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:200
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:112
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:116
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:119
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:122
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:125
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:129
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:133
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:141
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:147
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:151
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:155
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:159
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:163
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:190
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:195
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:199
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:207
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:211
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:217
@@ -1074,17 +1082,17 @@ msgstr "無限制"
 msgid "Unmodified"
 msgstr "不修改"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:60
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:65
 msgid "Update"
 msgstr "更新"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:52
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:57
 msgid "Update At"
 msgstr "更新時間"
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/app.js:83
 msgid "Update Dashboard"
-msgstr "更新儀表板"
+msgstr "更新面板"
 
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:524
 msgid "Update Interval"
@@ -1106,7 +1114,15 @@ msgstr "使用 Hosts"
 msgid "Use System Hosts"
 msgstr "使用系統的 Hosts"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:37
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:119
+msgid "Use for Subscription Content"
+msgstr "用於訂閱內容"
+
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:115
+msgid "Use for Subscription Info"
+msgstr "用於訂閱資訊"
+
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:42
 msgid "Used"
 msgstr "已使用"
 
@@ -1114,11 +1130,11 @@ msgstr "已使用"
 msgid "User"
 msgstr "使用者"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:73
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/profile.js:78
 msgid "User Agent"
 msgstr "使用者代理（UA）"
 
-#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:180
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/mixin.js:179
 msgid "Username"
 msgstr "使用者名稱"
 
