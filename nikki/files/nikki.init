@@ -32,6 +32,18 @@ boot() {
 	boot_func < /dev/null > /dev/null 2>&1 &
 }
 
+add_subscription_cron() {
+	local section; section="$1"
+	local auto_update auto_update_cron
+	config_get_bool auto_update "$section" "auto_update" 0
+	config_get auto_update_cron "$section" "auto_update_cron"
+	if [ "$auto_update" != 1 ] || [ -z "$auto_update_cron" ]; then
+		return
+	fi
+	log "App" "Set subscription auto update: $section."
+	echo "$auto_update_cron /etc/init.d/nikki update_subscription $section auto #nikki subscription auto update" >> "/etc/crontabs/root"
+}
+
 start_service() {
 	# prepare files
 	prepare_files
@@ -296,6 +308,8 @@ start_service() {
 		log "App" "Set log scheduled clear."
 		echo "$log_scheduled_clear_cron /etc/init.d/nikki clear_logs #nikki log scheduled clear" >> "/etc/crontabs/root"
 	fi
+	## add subscription auto update cron if needed
+	config_foreach add_subscription_cron subscription
 	# set started flag
 	touch "$STARTED_FLAG_PATH"
 }
@@ -548,6 +562,7 @@ clear_logs() {
 
 update_subscription() {
 	local section; section="$1"
+	local mode; mode="$2"
 	if [ -z "$section" ]; then
 		return
 	fi
@@ -591,6 +606,7 @@ update_subscription() {
 	local tmpfile; tmpfile="$TEMP_DIR/$section.yaml"
 	local info_file
 	local file; file="$SUBSCRIPTIONS_DIR/$section.yaml"
+	local old_hash; old_hash=$(md5sum "$file" 2> /dev/null | cut -d ' ' -f 1)
 	# fetch subscription info
 	if [ -n "$info_url" ]; then
 		log "Profile" "Fetch subscription info."
@@ -668,6 +684,16 @@ update_subscription() {
 		# update subscription file
 		rm -f "$info_request_header_tmpfile" "$request_header_tmpfile" "$info_header_tmpfile" "$header_tmpfile"
 		mv -f "$tmpfile" "$file"
+		# reload only when the subscription content really changed and this was an automatic update
+		if [ "$mode" = "auto" ]; then
+			local new_hash; new_hash=$(md5sum "$file" 2> /dev/null | cut -d ' ' -f 1)
+			if [ "$old_hash" != "$new_hash" ] && /etc/init.d/nikki running > /dev/null 2>&1; then
+				log "Profile" "Subscription content changed, reloading."
+				/etc/init.d/nikki reload > /dev/null 2>&1
+			else
+				log "Profile" "Subscription content unchanged, skip reloading."
+			fi
+		fi
 	elif [ "$success" = 0 ]; then
 		log "Profile" "Subscription update failed."
 		# update subscription info

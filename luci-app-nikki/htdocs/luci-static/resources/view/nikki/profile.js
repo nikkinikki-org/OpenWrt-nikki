@@ -90,6 +90,17 @@ return view.extend({
         o.value('remote', _('Remote'));
         o.value('local', _('Local'));
 
+        o = s.option(form.Flag, 'auto_update', _('Auto Update'));
+        o.default = '0';
+        o.modalonly = true;
+        o.rmempty = false;
+
+        o = s.option(form.Value, 'auto_update_cron', _('Auto Update Cron'));
+        o.default = '0 4 * * *';
+        o.modalonly = true;
+        o.retain = true;
+        o.depends('auto_update', '1');
+
         o = s.option(form.SectionValue, '_headers', form.TableSection, 'subscription_header', _('Headers'));
         o.modalonly = true;
         o.subsection.addremove = true;
