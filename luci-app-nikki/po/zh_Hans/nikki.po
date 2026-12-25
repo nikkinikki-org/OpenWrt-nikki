@@ -1141,3 +1141,11 @@ msgstr "用户名"
 #: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/app.js:128
 msgid "procd Config"
 msgstr "procd 配置"
+
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/proxy.js:122
+msgid "Inbound Device"
+msgstr "入站设备"
+
+#: applications/luci-app-nikki/htdocs/luci-static/resources/view/nikki/proxy.js:130
+msgid "Invalid device name."
+msgstr "设备名称无效。"

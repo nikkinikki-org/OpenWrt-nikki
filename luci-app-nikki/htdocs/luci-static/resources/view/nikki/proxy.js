@@ -109,7 +109,7 @@ return view.extend({
 
         o = s.taboption('lan', form.DynamicList, 'lan_inbound_interface', _('Inbound Interface'));
         o.retain = true;
-        o.rmempty = false;
+        o.rmempty = true;
         o.depends('lan_proxy', '1');
 
         for (const network of networks) {
@@ -118,6 +118,17 @@ return view.extend({
             }
             o.value(network.getName());
         }
+
+        o = s.taboption('lan', widgets.DeviceSelect, 'lan_inbound_device', _('Inbound Device'));
+        o.multiple = true;
+        o.noaliases = true;
+        o.retain = true;
+        o.rmempty = true;
+        o.depends('lan_proxy', '1');
+        o.validate = function (section_id, value) {
+            return L.toArray(value).every(name => name !== 'lo' && /^[A-Za-z0-9_.:-]{1,15}$/.test(name))
+                || _('Invalid device name.');
+        };
 
         o = s.taboption('lan', form.SectionValue, '_lan_access_control', form.TableSection, 'lan_access_control', _('Access Control'));
         o.retain = true;

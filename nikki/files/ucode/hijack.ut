@@ -93,10 +93,15 @@
 	const lan_proxy = uci_bool(uci.get('nikki', 'proxy', 'lan_proxy'));
 	const lan_inbound_interface = uci_array(uci.get('nikki', 'proxy', 'lan_inbound_interface'));
 	const lan_inbound_device = [];
+	for (let device in uci_array(uci.get('nikki', 'proxy', 'lan_inbound_device'))) {
+		if (device != 'lo' && match(device, /^[A-Za-z0-9_.:-]{1,15}$/) && index(lan_inbound_device, device) < 0) {
+			push(lan_inbound_device, device);
+		}
+	}
 	for (let interface in lan_inbound_interface) {
 		const status = ubus.call('network.interface', 'status', { 'interface': interface });
 		const device = status?.l3_device ?? status?.device ?? '';
-		if (device != '') {
+		if (device != '' && index(lan_inbound_device, device) < 0) {
 			push(lan_inbound_device, device);
 		}
 	}
