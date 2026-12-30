@@ -144,7 +144,7 @@ if (uci_bool(uci.get('nikki', 'mixin', 'sniffer_sniff'))) {
 		if (!uci_bool(section.enabled)) {
 			return;
 		}
-		config['sniffer']['sniff'][section.protocol]['port'] = uci_array(section.port);
+		config['sniffer']['sniff'][section.protocol]['ports'] = uci_array(section.port);
 		config['sniffer']['sniff'][section.protocol]['override-destination'] = uci_bool(section.overwrite_destination);
 	});
 }
@@ -164,7 +164,7 @@ if (uci_bool(uci.get('nikki', 'mixin', 'rule_provider'))) {
 				type: section.type,
 				url: section.url,
 				proxy: section.node,
-				size_limit: section.file_size_limit,
+				'size-limit': section.file_size_limit,
 				format: section.file_format,
 				behavior: section.behavior,
 				interval: section.update_interval,
